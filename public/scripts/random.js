@@ -42,38 +42,7 @@ async function initializeRandomGenerator() {
 
     // Load JSON files from the data folder.
     async function loadData() {
-
-        const names = [
-            "species",
-            "classes",
-            "backgrounds",
-            "rules"
-        ];
-
-        const results = await Promise.all(
-            names.map(async function (name) {
-
-                const response = await fetch(
-                    "data/" + name + ".json"
-                );
-
-                if (!response.ok) {
-                    throw new Error(
-                        "Could not load " + name + ".json"
-                    );
-                }
-
-                return response.json();
-            })
-        );
-
-        const loadedData = {};
-
-        names.forEach(function (name, index) {
-            loadedData[name] = results[index];
-        });
-
-        return loadedData;
+        return Open5e.loadCharacterData();
     }
 
     // Add choices to a dropdown.
@@ -482,6 +451,7 @@ async function initializeRandomGenerator() {
             )
         );
 
+        CharacterStorage.addSaveButton(output, character);
         getElement("randomResult").hidden = false;
     }
 

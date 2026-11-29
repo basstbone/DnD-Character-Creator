@@ -7,6 +7,7 @@
     <title>Create Character | 5E Compatible</title>
     <link rel="stylesheet" href="styles/styles.css">
     <script src="scripts/open5e.js" defer></script>
+    <script src="scripts/character-storage.js" defer></script>
     <script src="scripts/scripts.js" defer></script>
 </head>
 
@@ -14,7 +15,8 @@
     <header>
         <h1>D&D Character Creator</h1>
         <nav><a href="index.html">Home</a><a href="create.html" class="active">Create Character</a><a
-                href="random.html">Random Character</a><a href="characters.html">My Characters</a></nav>
+                href="random.html">Random Character</a><a href="characters.html">My Characters</a> <a href="rules.html">SRD Rules</a>
+        </nav>
     </header>
     <main>
         <section class="character-form">
@@ -93,13 +95,6 @@
                 <div class="form-buttons"><button type="reset" class="reset-button">Reset Form</button><button
                         class="button" type="submit">Preview Character</button></div>
             </form>
-            <section class="open5e-details">
-                <h2>Character Information</h2>
-
-                <div id="speciesDetails"></div>
-                <div id="classDetails"></div>
-                <div id="backgroundDetails"></div>
-            </section>
             <section id="preview" aria-live="polite" hidden></section>
         </section>
     </main>
