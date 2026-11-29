@@ -438,3 +438,10 @@ select:disabled {
   color: #d0c6bb;
   line-height: 1.6;
 }
+/* Saved character management */
+.saved-character { margin: 20px 0; padding: 20px; border: 1px solid #b99250; border-radius: 8px; }
+.saved-character button { margin: 8px 8px 8px 0; }
+.saved-character details { margin: 12px 0; }
+.saved-character summary { cursor: pointer; }
+.saved-character form label { display: block; margin: 12px 0; }
+.saved-character form input, .saved-character form textarea { display: block; width: 100%; box-sizing: border-box; }

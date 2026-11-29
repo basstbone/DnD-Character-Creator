@@ -36,36 +36,7 @@ async function initializeCharacterCreator() {
   }
 
   async function loadData() {
-
-    const names = [
-      "species",
-      "classes",
-      "backgrounds",
-      "rules"
-    ];
-
-    const results = await Promise.all(
-      names.map(async function (name) {
-
-        const response = await fetch(
-          "data/" + name + ".json"
-        );
-
-        if (!response.ok) {
-          throw new Error(
-            "Cannot load data/" + name + ".json"
-          );
-        }
-
-        return response.json();
-      })
-    );
-
-    return Object.fromEntries(
-      names.map(function (name, index) {
-        return [name, results[index]];
-      })
-    );
+      return Open5e.loadCharacterData();
   }
 
   function getScoreMethods() {
@@ -469,6 +440,19 @@ async function initializeCharacterCreator() {
       stats,
       note
     );
+
+    CharacterStorage.addSaveButton(preview, {
+      name: getElement("characterName").value.trim(),
+      species: getElement("species").value,
+      className: getElement("characterClass").value,
+      backgroundName: getElement("background").value,
+      alignment: getElement("alignment").value,
+      description: getElement("description").value,
+      scoreMethod: getElement("scoreMethod").value,
+      scores: { ...scores }, level, hp,
+      proficiencyBonus: data.rules.proficiencyBonus[level],
+      background, classData: characterClass
+    });
 
     preview.hidden = false;
 
