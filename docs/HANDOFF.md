@@ -403,5 +403,3 @@ The following improvements are recommended for the next developer.
 | Medium | Add printable and downloadable character sheets |
 | Low | Expand character creation to levels 1–20 |
 | Low | Improve mobile responsiveness and accessibility |
-
-## [Individual Reports]()
