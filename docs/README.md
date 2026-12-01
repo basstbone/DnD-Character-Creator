@@ -14,7 +14,7 @@ Follow all instructions that the site tells you to do.
 `HTML/CSS/JS` → `Node/Express` → `MongoDB` → `Render` → `GCP`
 
 ## Project
-[INDIA](https://github.com/basstbone/DnD-Character-Creator/blob/main/docs/INDIA.md) | [JULIETT] | [KILO](https://github.com/basstbone/DnD-Character-Creator/blob/main/docs/KILO.md) | [Capabilities] | [Individual Reports]
+[INDIA](https://github.com/basstbone/DnD-Character-Creator/blob/main/docs/INDIA.md) | [JULIETT] | [KILO](https://github.com/basstbone/DnD-Character-Creator/blob/main/docs/KILO.md) | [Capabilities](https://github.com/basstbone/DnD-Character-Creator/issues/37) | [Individual Reports](https://github.com/basstbone/DnD-Character-Creator/blob/main/docs/REPORT.md)
 
 ## Team
 Sean Oliver
